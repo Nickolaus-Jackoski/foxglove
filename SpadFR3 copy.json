@@ -1,0 +1,337 @@
+{
+  "configById": {
+    "3D!4ilngpe": {
+      "cameraState": {
+        "perspective": true,
+        "distance": 6.41762276786766,
+        "phi": 80.22094596658715,
+        "thetaOffset": 167.97703940581084,
+        "targetOffset": [
+          0.9303317502674985,
+          -2.430052990818681,
+          1.528968507349596e-16
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {
+        "transforms": {
+          "showLabel": false,
+          "visible": true
+        },
+        "meshUpAxis": "z_up",
+        "backgroundColor": "#424045",
+        "ignoreColladaUpAxis": true,
+        "enableStats": false,
+        "syncCamera": false
+      },
+      "transforms": {
+        "frame:fp3_base": {
+          "visible": true
+        },
+        "frame:base": {
+          "visible": true
+        },
+        "frame:fp3_link0": {
+          "visible": true
+        },
+        "frame:fp3_link1": {
+          "visible": true
+        },
+        "frame:link5_sensor_1": {
+          "visible": true
+        },
+        "frame:link5_sensor_2": {
+          "visible": true
+        },
+        "frame:fr3_link1": {},
+        "frame:fr3_link5": {
+          "visible": true
+        },
+        "frame:link5_skin": {
+          "visible": true
+        },
+        "frame:link5_sensor_0": {
+          "visible": true
+        },
+        "frame:link5_sensor_3": {
+          "visible": true
+        },
+        "frame:link5_sensor_4": {
+          "visible": true
+        },
+        "frame:link5_sensor_5": {
+          "visible": true
+        },
+        "frame:link5_sensor_7": {
+          "visible": false
+        },
+        "frame:link5_sensor_6": {
+          "visible": false
+        },
+        "frame:panda_link0": {
+          "visible": true
+        },
+        "frame:control_point5": {
+          "visible": true
+        },
+        "frame:fr3_link5/sensor_0": {
+          "visible": true
+        },
+        "frame:fr3_link3": {
+          "visible": true
+        }
+      },
+      "topics": {
+        "/cam0/info": {
+          "visible": true,
+          "planarProjectionFactor": 0
+        },
+        "/cam0": {
+          "visible": true,
+          "cameraInfoTopic": "/cam0/info"
+        },
+        "/sensor_pc_data_0": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "stixelsEnabled": false,
+          "gradient": [
+            "#001fffff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2
+        },
+        "/sensor_pc_data_1": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "gradient": [
+            "#03ff00ff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2,
+          "flatColor": "#ed8080ff"
+        },
+        "/sensor_pc_data_2": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "gradient": [
+            "#03ff00ff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2,
+          "flatColor": "#80ede8ff"
+        },
+        "/sensor_pc_data_3": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "gradient": [
+            "#03ff00ff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2,
+          "flatColor": "#ed80c3ff"
+        },
+        "/sensor_pc_data_4": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "gradient": [
+            "#03ff00ff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2
+        },
+        "/sensor_pc_data_5": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "gradient": [
+            "#03ff00ff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2,
+          "flatColor": "#eddb80ff"
+        },
+        "/sensor_pc_data_6": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "gradient": [
+            "#03ff00ff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2,
+          "flatColor": "#edb180ff"
+        },
+        "/sensor_pc_data_7": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "flat",
+          "colorMap": "turbo",
+          "pointSize": 10,
+          "gradient": [
+            "#03ff00ff",
+            "#ff0000ff"
+          ],
+          "maxValue": 2,
+          "flatColor": "#80ed86ff"
+        },
+        "/cam1": {
+          "visible": false
+        },
+        "/sensor_pc_data": {
+          "visible": true
+        },
+        "/move_base_simple/goal": {
+          "visible": true
+        },
+        "/robot_description": {
+          "visible": true,
+          "links": {
+            "fr3_link6": {
+              "visible": true
+            },
+            "base": {
+              "visible": true
+            },
+            "fr3_link1": {
+              "visible": true
+            },
+            "link6_sensor_5": {
+              "visible": true
+            },
+            "fr3_link3": {
+              "visible": true
+            }
+          }
+        },
+        "/sensor_pos": {
+          "visible": true
+        },
+        "/initialpose": {
+          "visible": true
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": true,
+          "frameLocked": true,
+          "label": "Grid",
+          "instanceId": "b8aa974b-fa23-495b-878d-0c47e6f4df0c",
+          "layerId": "foxglove.Grid",
+          "size": 10,
+          "divisions": 10,
+          "lineWidth": 1,
+          "color": "#248eff",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ab905d31-a0fe-4aa4-be33-f30b889a018d": {
+          "displayMode": "auto",
+          "fallbackColor": "#4994cc",
+          "showAxis": false,
+          "axisScale": 1,
+          "showOutlines": true,
+          "opacity": 1,
+          "visible": true,
+          "frameLocked": true,
+          "instanceId": "ab905d31-a0fe-4aa4-be33-f30b889a018d",
+          "label": "URDF",
+          "layerId": "foxglove.Urdf",
+          "sourceType": "url",
+          "url": "https://cdn.jsdelivr.net/gh/cKohl10/gentact_ros_tools@main/urdf/compiled/fr3_2356_fancy.urdf",
+          "filePath": "/home/caleb/ros2_ws/src/gentact_ros_tools/urdf/compiled/fr3_link5_spad.urdf",
+          "parameter": "",
+          "topic": "",
+          "framePrefix": "",
+          "order": 2,
+          "links": {
+            "fr3_link1": {
+              "visible": true
+            },
+            "link2_sensor_6": {
+              "visible": true
+            },
+            "fr3_link3": {
+              "visible": true
+            },
+            "fr3_link4": {
+              "visible": true
+            },
+            "fr3_link5": {
+              "visible": true
+            },
+            "link5_skin": {
+              "visible": true
+            },
+            "link2_sensor_1": {
+              "visible": true
+            },
+            "link2_sensor_2": {
+              "visible": true
+            },
+            "base": {
+              "visible": true
+            }
+          }
+        }
+      },
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "imageMode": {},
+      "followTf": "world"
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": "3D!4ilngpe"
+}
